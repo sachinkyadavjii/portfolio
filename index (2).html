@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sachin Kumar Yadav | Portfolio</title>
+  <meta name="description" content="Portfolio of Sachin Kumar Yadav - Python developer, automation and data dashboards." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="bg"></canvas>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="progress" id="progress"></div>
+
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">SKY<span>.</span>dev</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav id="menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="btn-mini">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <p class="tag mono">&gt; system.online <span class="blink">_</span></p>
+        <h1 class="glitch" data-text="SACHIN KUMAR YADAV">SACHIN KUMAR YADAV</h1>
+        <h2 class="role mono"><span id="typed"></span><span class="caret">|</span></h2>
+        <p class="lead">I build smart Python tools, automation scripts and data dashboards that turn messy problems into clean, working systems.</p>
+        <div class="cta">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn ghost">Contact Me</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/sachinkyadavjii" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/sachin-kumar-yadav-108810361/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.400 20.500h-3.600v-5.600c0-1.300 0-3-1.800-3s-2.100 1.400-2.100 2.900v5.700H9.400V9h3.400v1.600h.1c.5-.9 1.600-1.800 3.400-1.800 3.600 0 4.300 2.400 4.300 5.500v6.200zM5.300 7.400a2.100 2.100 0 1 1 0-4.200 2.100 2.100 0 0 1 0 4.200zM7.100 20.500H3.600V9h3.500v11.500zM22.200 0H1.800C.8 0 0 .8 0 1.700v20.600c0 .9.800 1.700 1.800 1.700h20.400c1 0 1.800-.8 1.800-1.700V1.700C24 .8 23.200 0 22.200 0z"/></svg>
+          </a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint mono">scroll<span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h3 class="title reveal"><span class="mono">01.</span> About Me</h3>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Hi, I'm <b>Sachin Kumar Yadav</b>. I love building practical software - from file-organising automation to HR analytics dashboards and personal productivity systems.</p>
+          <p>I enjoy turning ideas into working products using <b>Python</b>, <b>HTML/CSS/JavaScript</b> and clean problem-solving. I'm always learning, shipping small projects and improving them step by step.</p>
+          <p>Open to internships, freelance work and collaborations. Let's build something great together.</p>
+        </div>
+        <div class="stats reveal">
+          <div class="stat"><span class="num" data-count="4">0</span><small>Public Projects</small></div>
+          <div class="stat"><span class="num" data-count="2">0</span><small>Languages</small></div>
+          <div class="stat"><span class="num" data-count="100" data-suffix="%">0</span><small>Curiosity</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h3 class="title reveal"><span class="mono">02.</span> Skills</h3>
+      <div class="skills reveal">
+        <div class="skill"><div class="skill-top"><span>Python</span><span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+        <div class="skill"><div class="skill-top"><span>HTML &amp; CSS</span><span>80%</span></div><div class="bar"><i data-w="80"></i></div></div>
+        <div class="skill"><div class="skill-top"><span>JavaScript</span><span>70%</span></div><div class="bar"><i data-w="70"></i></div></div>
+        <div class="skill"><div class="skill-top"><span>Data Analysis / Dashboards</span><span>75%</span></div><div class="bar"><i data-w="75"></i></div></div>
+        <div class="skill"><div class="skill-top"><span>Automation Scripting</span><span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+        <div class="skill"><div class="skill-top"><span>Git &amp; GitHub</span><span>75%</span></div><div class="bar"><i data-w="75"></i></div></div>
+      </div>
+      <div class="chips reveal">
+        <span>Python</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Git</span><span>GitHub</span><span>Data Viz</span><span>Automation</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h3 class="title reveal"><span class="mono">03.</span> Projects</h3>
+      <div class="cards">
+        <a class="card tilt reveal" href="https://github.com/sachinkyadavjii/Smart-File-Organizer" target="_blank" rel="noopener">
+          <div class="card-glow"></div>
+          <span class="lang mono">Python</span>
+          <h4>Smart File Organizer</h4>
+          <p>Automation tool that cleans messy folders by sorting files into neat categories automatically.</p>
+          <span class="go mono">view repo &rarr;</span>
+        </a>
+        <a class="card tilt reveal" href="https://github.com/sachinkyadavjii/hr-analytics-dashboard" target="_blank" rel="noopener">
+          <div class="card-glow"></div>
+          <span class="lang mono">Python</span>
+          <h4>HR Analytics Dashboard</h4>
+          <p>Dashboard that turns HR data into clear insights about workforce, attrition and performance.</p>
+          <span class="go mono">view repo &rarr;</span>
+        </a>
+        <a class="card tilt reveal" href="https://github.com/sachinkyadavjii/LifeOS" target="_blank" rel="noopener">
+          <div class="card-glow"></div>
+          <span class="lang mono">HTML</span>
+          <h4>LifeOS</h4>
+          <p>A personal life-management system to organise goals, habits and daily planning in one place.</p>
+          <span class="go mono">view repo &rarr;</span>
+        </a>
+        <a class="card tilt reveal" href="https://github.com/sachinkyadavjii/Expense-Tracker-" target="_blank" rel="noopener">
+          <div class="card-glow"></div>
+          <span class="lang mono">Python</span>
+          <h4>Expense Tracker</h4>
+          <p>Simple and effective tracker to log expenses and understand where your money goes.</p>
+          <span class="go mono">view repo &rarr;</span>
+        </a>
+      </div>
+      <div class="center reveal"><a href="https://github.com/sachinkyadavjii?tab=repositories" target="_blank" rel="noopener" class="btn ghost">All Repositories</a></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h3 class="title reveal"><span class="mono">04.</span> Contact Me</h3>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p>Have a project, an opportunity or just want to say hi? Fill the form and your message will reach me directly.</p>
+          <ul class="mono">
+            <li>&gt; github: <a href="https://github.com/sachinkyadavjii" target="_blank" rel="noopener">sachinkyadavjii</a></li>
+            <li>&gt; linkedin: <a href="https://www.linkedin.com/in/sachin-kumar-yadav-108810361/" target="_blank" rel="noopener">sachin-kumar-yadav</a></li>
+            <li>&gt; status: <span class="ok">open to work</span></li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="form reveal" novalidate>
+          <div class="field">
+            <input type="text" id="name" name="name" placeholder=" " required minlength="2" autocomplete="name" />
+            <label for="name">Your Name</label>
+            <small class="err"></small>
+          </div>
+          <div class="field">
+            <input type="email" id="email" name="email" placeholder=" " required autocomplete="email" />
+            <label for="email">Your Email</label>
+            <small class="err"></small>
+          </div>
+          <div class="field">
+            <input type="text" id="subject" name="subject" placeholder=" " required minlength="3" />
+            <label for="subject">Subject</label>
+            <small class="err"></small>
+          </div>
+          <div class="field">
+            <textarea id="message" name="message" rows="5" placeholder=" " required minlength="10"></textarea>
+            <label for="message">Your Message</label>
+            <small class="err"></small>
+          </div>
+          <input type="text" name="_honey" id="honey" tabindex="-1" autocomplete="off" class="hp" />
+          <button type="submit" class="btn primary full" id="sendBtn"><span>Send Message</span></button>
+          <p class="status mono" id="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <p>&copy; <span id="year"></span> Sachin Kumar Yadav &middot; Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
