@@ -3,7 +3,7 @@
    ===================================================== */
 const CONFIG = {
   // Is email par contact form ke messages aayenge
-  CONTACT_EMAIL: "sachinky46@gmail.com",
+  CONTACT_EMAIL: "your-email@example.com",
   // true = pehle Formsubmit se direct inbox me bhejega, fail hua to mail app khulega
   USE_FORMSUBMIT: true,
 };
@@ -95,7 +95,7 @@ menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => menu
 
 /* ---------- Typing effect ---------- */
 (function () {
-  const roles = ["Python Developer", "Automation Builder", "Data Dashboard Creator", "Web Enthusiast"];
+  const roles = ["Data Analyst", "Data Scientist", "Python Developer", "Automation Builder"];
   const el = document.getElementById("typed");
   let r = 0, c = 0, del = false;
   function tick() {
@@ -167,8 +167,8 @@ document.querySelectorAll(".tilt").forEach((card) => {
     const v = input.value.trim();
     let msg = "";
     if (!v) msg = "Ye field zaroori hai";
-    else if (input.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) msg = "Write your correct Email";
-    else if (input.minLength > 0 && v.length < input.minLength) msg = "limited words " + input.minLength + " characters likho";
+    else if (input.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) msg = "Sahi email daalo";
+    else if (input.minLength > 0 && v.length < input.minLength) msg = "Kam se kam " + input.minLength + " characters likho";
     wrap.classList.toggle("invalid", !!msg);
     err.textContent = msg;
     return !msg;
