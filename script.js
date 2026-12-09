@@ -3,7 +3,7 @@
    ===================================================== */
 const CONFIG = {
   // Is email par contact form ke messages aayenge
-  CONTACT_EMAIL: "your-email@example.com",
+  CONTACT_EMAIL: "sachinky46@gmail.com",
   // true = pehle Formsubmit se direct inbox me bhejega, fail hua to mail app khulega
   USE_FORMSUBMIT: true,
 };
